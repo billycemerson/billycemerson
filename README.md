@@ -23,6 +23,5 @@ Statistics graduate who turns data into stories people can actually understand. 
 
 ![](https://github-readme-stats.shion.dev/api?username=billycemerson&theme=transparent&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=billycemerson&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=billycemerson&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=billycemerson&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact&hide=jupyter%20notebook)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
